@@ -1,0 +1,13 @@
+package com.example.Device.repository;
+
+
+import com.example.Device.model.Device;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+@Repository
+public interface DeviceRepository extends CrudRepository<Device, Long> {
+    List<Device> findByUserId(int userId);
+}
